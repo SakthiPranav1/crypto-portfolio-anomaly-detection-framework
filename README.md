@@ -186,6 +186,11 @@ python scripts/run_streaming.py
 ```
 crypto-portfolio-anomaly-detection-framework/
 │
+├── logs/
+│   ├── fit/
+│   ├── agent_decisions.log
+│   └── agent_report.json
+│
 ├── notebooks/
 │   ├── lstm_training.ipynb
 │   └── model_evaluation.ipynb
@@ -195,9 +200,16 @@ crypto-portfolio-anomaly-detection-framework/
 │   └── test_ws.py
 │
 ├── src/
+│   ├── agent.py
+│   ├── batch_processor.py
+│   ├── config.py
+│   ├── data_pipeline.py
+│   ├── model.py
+│   ├── streaming.py
+│   ├── tfrecord_utils.py
+│   ├── train_model.py
 │
 ├── requirements.txt
-├── README.md
 ```
 
 ---
