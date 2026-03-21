@@ -1,0 +1,28 @@
+2026-01-27 22:35:56.286326: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-01-27 22:35:58.164280: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-01-27 22:36:00.185134: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+============================================================
+PHASE 2: DATA PIPELINE VERIFICATION
+============================================================
+
+Found 238 TFRecord files
+
+Creating dataset...
+Creating dataset from 238 TFRecord files...
+
+Dataset Info:
+  Batch shape: (32, 60, 9)
+  Label shape: (32, 1)
+  Data type: float32
+  Sequence length: 60
+  Features per step: 9
+Traceback (most recent call last):
+  File "D:\ALL DESKTOP FOLDERS\sem-6\big o data\Project\src\data_pipeline.py", line 572, in <module>
+    verify_pipeline()
+  File "D:\ALL DESKTOP FOLDERS\sem-6\big o data\Project\src\data_pipeline.py", line 525, in verify_pipeline
+    print(f"\n\u2713 Sequence length correct: {expected_seq_len}")
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2713' in position 2: character maps to <undefined>

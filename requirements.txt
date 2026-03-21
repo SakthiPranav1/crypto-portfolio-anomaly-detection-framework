@@ -1,0 +1,17 @@
+# Phase 1: Batch Infrastructure Requirements
+# ==========================================
+
+# Apache Spark for distributed data processing
+pyspark>=3.0.0
+
+# NumPy for numerical operations
+numpy>=1.19.0
+
+# Pandas for data manipulation (used in sequence creation)
+pandas>=1.0.0
+
+# Optional: TensorFlow (for Phase 2 TFRecord reading)
+# tensorflow>=2.0.0
+
+# Optional: PyArrow for Parquet file operations
+pyarrow>=4.0.0

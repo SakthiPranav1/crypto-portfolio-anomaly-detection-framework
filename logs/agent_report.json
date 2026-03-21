@@ -1,0 +1,91 @@
+{
+  "portfolio": {
+    "capital": 94801.91,
+    "portfolio_value": 99973.08,
+    "total_return_pct": -0.0269,
+    "positions": {
+      "ETH-USDT": 4.226364
+    },
+    "total_trades": 1,
+    "buys": 1,
+    "sells": 0
+  },
+  "action_distribution": {
+    "HOLD": 394,
+    "SELL": 54,
+    "BUY": 1,
+    "ALERT": 6
+  },
+  "total_decisions": 455,
+  "asset_breakdown": {
+    "BTC-USDT": {
+      "regime": "sideways",
+      "risk": "low",
+      "sharpe_ratio": -0.0241,
+      "mean_predicted_return": -3.346e-05,
+      "position": 0.0,
+      "realized_pnl_pct": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "volatility_60": 0.007802,
+      "predictions_seen": 100
+    },
+    "ETH-USDT": {
+      "regime": "sideways",
+      "risk": "low",
+      "sharpe_ratio": 0.2396,
+      "mean_predicted_return": 0.00034707,
+      "position": 4.2263640606357304,
+      "realized_pnl_pct": 0.0,
+      "unrealized_pnl_pct": -0.5179,
+      "volatility_60": 0.007791,
+      "predictions_seen": 100
+    },
+    "BNB-USDT": {
+      "regime": "sideways",
+      "risk": "low",
+      "sharpe_ratio": -0.1289,
+      "mean_predicted_return": -0.00013764,
+      "position": 0.0,
+      "realized_pnl_pct": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "volatility_60": 0.00659,
+      "predictions_seen": 100
+    },
+    "ADA-USDT": {
+      "regime": "sideways",
+      "risk": "low",
+      "sharpe_ratio": 0.0321,
+      "mean_predicted_return": 6.293e-05,
+      "position": 0.0,
+      "realized_pnl_pct": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "volatility_60": 0.009988,
+      "predictions_seen": 100
+    },
+    "SOL-USDT": {
+      "regime": "bearish",
+      "risk": "low",
+      "sharpe_ratio": -0.3104,
+      "mean_predicted_return": -0.00063821,
+      "position": 0.0,
+      "realized_pnl_pct": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "volatility_60": 0.01201,
+      "predictions_seen": 100
+    }
+  },
+  "recent_trades": [
+    {
+      "timestamp": "2026-03-04T20:33:51.788730",
+      "action": "BUY",
+      "asset": "ETH-USDT",
+      "price": 1229.9200439453125,
+      "quantity": 4.2263640606357304,
+      "amount": 5198.089871185987,
+      "pnl": 0,
+      "reason": "BUY [Sharpe=0.520]: return=0.000353 outweighs vol=0.000680, regime=sideways",
+      "confidence": 0.6017828088406738,
+      "capital_after": 94801.91012881401
+    }
+  ]
+}

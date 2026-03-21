@@ -1,0 +1,358 @@
+2026-03-04 19:05:32,000 [INFO] Agent: ============================================================
+2026-03-04 19:05:35,000 [INFO] Agent: AGENTIC DECISION SUBSYSTEM INITIALISED
+2026-03-04 19:05:38,000 [INFO] Agent: Capital : $100,000.00
+2026-03-04 19:05:41,000 [INFO] Agent: Max position : 20.0% per asset
+2026-03-04 19:05:44,000 [INFO] Agent: Stop-loss : -3.0%
+2026-03-04 19:05:47,000 [INFO] Agent: Take-profit : 5.0%
+2026-03-04 19:05:50,000 [INFO] Agent: Sharpe gate : >= 0.5
+2026-03-04 19:05:53,000 [INFO] Agent: ============================================================
+2026-03-04 19:05:56,000 [INFO] Agent: SELL SOL-USDT | $14.02 | conf=70% | regime=bullish | risk=low | SELL [Sharpe=-0.662]: return=-0.000188 outweighs vol=0.000284, regime=bullish
+2026-03-04 19:05:59,000 [INFO] Agent: SELL BNB-USDT | $269.65 | conf=95% | regime=bearish | risk=low | SELL [Sharpe=0.644]: return=0.000327 outweighs vol=0.000508, regime=bearish
+2026-03-04 19:06:02,000 [INFO] Agent: BUY SOL-USDT | $14.04 | conf=84% | regime=bullish | risk=low | BUY [Sharpe=-0.803]: return=-0.000744 outweighs vol=0.000927, regime=bullish
+2026-03-04 19:06:05,000 [INFO] Agent: SELL BNB-USDT | $269.54 | conf=73% | regime=bullish | risk=low | SELL [Sharpe=-1.146]: return=0.000556 outweighs vol=0.000485, regime=bullish
+2026-03-04 19:06:08,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=70% | regime=sideways | risk=medium | SELL [Sharpe=0.227]: return=0.000454 outweighs vol=0.002, regime=sideways
+2026-03-04 19:06:11,000 [INFO] Agent: BUY BTC-USDT | $16502.14 | conf=69% | regime=bullish | risk=low | BUY [Sharpe=0.012]: return=-0.000233 outweighs vol=0.00233, regime=bullish
+2026-03-04 19:06:14,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=65% | regime=bearish | risk=medium | SELL [Sharpe=-0.769]: return=0.00046 outweighs vol=0.000598, regime=bearish
+2026-03-04 19:06:17,000 [INFO] Agent: BUY SOL-USDT | $14.05 | conf=64% | regime=bearish | risk=medium | BUY [Sharpe=0.36]: return=0.000365 outweighs vol=0.001014, regime=bearish
+2026-03-04 19:06:20,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=86% | regime=bullish | risk=medium | SELL [Sharpe=0.259]: return=-0.000858 outweighs vol=0.003313, regime=bullish
+2026-03-04 19:06:23,000 [INFO] Agent: SELL BNB-USDT | $269.64 | conf=68% | regime=sideways | risk=medium | SELL [Sharpe=0.186]: return=-0.000652 outweighs vol=0.003505, regime=sideways
+2026-03-04 19:06:26,000 [INFO] Agent: SELL SOL-USDT | $14.08 | conf=74% | regime=sideways | risk=medium | SELL [Sharpe=-1.023]: return=3.5e-05 outweighs vol=3.4e-05, regime=sideways
+2026-03-04 19:06:29,000 [INFO] Agent: SELL BTC-USDT | $16484.63 | conf=86% | regime=bearish | risk=medium | SELL [Sharpe=0.657]: return=-0.000237 outweighs vol=0.000361, regime=bearish
+2026-03-04 19:06:32,000 [INFO] Agent: BUY ADA-USDT | $0.33 | conf=81% | regime=bullish | risk=low | BUY [Sharpe=-1.056]: return=0.000448 outweighs vol=0.000424, regime=bullish
+2026-03-04 19:06:35,000 [INFO] Agent: BUY BNB-USDT | $270.04 | conf=63% | regime=bullish | risk=low | BUY [Sharpe=-0.335]: return=0.000172 outweighs vol=0.000513, regime=bullish
+2026-03-04 19:06:38,000 [INFO] Agent: BUY BNB-USDT | $269.74 | conf=86% | regime=sideways | risk=medium | BUY [Sharpe=-1.16]: return=-0.000301 outweighs vol=0.000259, regime=sideways
+2026-03-04 19:06:41,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=95% | regime=sideways | risk=low | SELL [Sharpe=-0.436]: return=0.000491 outweighs vol=0.001126, regime=sideways
+2026-03-04 19:06:44,000 [INFO] Agent: BUY BNB-USDT | $270.19 | conf=86% | regime=sideways | risk=medium | BUY [Sharpe=0.206]: return=-0.000823 outweighs vol=0.003995, regime=sideways
+2026-03-04 19:06:47,000 [INFO] Agent: SELL BTC-USDT | $16498.30 | conf=75% | regime=bullish | risk=medium | SELL [Sharpe=-0.706]: return=0.000156 outweighs vol=0.000221, regime=bullish
+2026-03-04 19:06:50,000 [INFO] Agent: SELL BTC-USDT | $16528.87 | conf=91% | regime=bearish | risk=medium | SELL [Sharpe=0.332]: return=-0.000681 outweighs vol=0.002051, regime=bearish
+2026-03-04 19:06:53,000 [INFO] Agent: BUY ADA-USDT | $0.33 | conf=83% | regime=sideways | risk=low | BUY [Sharpe=0.491]: return=-0.000512 outweighs vol=0.001043, regime=sideways
+2026-03-04 19:06:56,000 [INFO] Agent: BUY BTC-USDT | $16520.21 | conf=82% | regime=bearish | risk=low | BUY [Sharpe=-0.713]: return=0.00012 outweighs vol=0.000168, regime=bearish
+2026-03-04 19:06:59,000 [INFO] Agent: BUY SOL-USDT | $14.08 | conf=81% | regime=bearish | risk=low | BUY [Sharpe=0.069]: return=0.000239 outweighs vol=0.00239, regime=bearish
+2026-03-04 19:07:02,000 [INFO] Agent: BUY BTC-USDT | $16545.76 | conf=77% | regime=bearish | risk=medium | BUY [Sharpe=0.26]: return=-0.000883 outweighs vol=0.003396, regime=bearish
+2026-03-04 19:07:05,000 [INFO] Agent: BUY BNB-USDT | $270.64 | conf=61% | regime=bearish | risk=low | BUY [Sharpe=0.597]: return=0.000703 outweighs vol=0.001178, regime=bearish
+2026-03-04 19:07:08,000 [INFO] Agent: BUY BNB-USDT | $270.18 | conf=62% | regime=sideways | risk=low | BUY [Sharpe=-0.977]: return=-6.4e-05 outweighs vol=6.6e-05, regime=sideways
+2026-03-04 19:07:11,000 [INFO] Agent: BUY BTC-USDT | $16517.18 | conf=73% | regime=bullish | risk=low | BUY [Sharpe=0.02]: return=0.000785 outweighs vol=0.00785, regime=bullish
+2026-03-04 19:07:14,000 [INFO] Agent: SELL BTC-USDT | $16548.48 | conf=83% | regime=sideways | risk=low | SELL [Sharpe=0.458]: return=0.000642 outweighs vol=0.001402, regime=sideways
+2026-03-04 19:07:17,000 [INFO] Agent: BUY BTC-USDT | $16516.84 | conf=65% | regime=sideways | risk=medium | BUY [Sharpe=-0.835]: return=-0.000945 outweighs vol=0.001132, regime=sideways
+2026-03-04 19:07:20,000 [INFO] Agent: SELL SOL-USDT | $14.06 | conf=60% | regime=sideways | risk=low | SELL [Sharpe=0.45]: return=0.00044 outweighs vol=0.000978, regime=sideways
+2026-03-04 19:07:23,000 [INFO] Agent: SELL ETH-USDT | $1200.42 | conf=66% | regime=bullish | risk=low | SELL [Sharpe=-0.37]: return=3.1e-05 outweighs vol=8.4e-05, regime=bullish
+2026-03-04 19:07:26,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=91% | regime=bearish | risk=low | SELL [Sharpe=-1.179]: return=-0.000107 outweighs vol=9.1e-05, regime=bearish
+2026-03-04 19:07:29,000 [INFO] Agent: BUY BNB-USDT | $270.25 | conf=65% | regime=bearish | risk=low | BUY [Sharpe=0.31]: return=0.000222 outweighs vol=0.000716, regime=bearish
+2026-03-04 19:07:32,000 [INFO] Agent: BUY BTC-USDT | $16509.57 | conf=83% | regime=bearish | risk=low | BUY [Sharpe=-0.844]: return=-0.000669 outweighs vol=0.000793, regime=bearish
+2026-03-04 19:07:35,000 [INFO] Agent: SELL BTC-USDT | $16516.22 | conf=68% | regime=bearish | risk=low | SELL [Sharpe=-0.121]: return=-0.000876 outweighs vol=0.00724, regime=bearish
+2026-03-04 19:07:38,000 [INFO] Agent: SELL ETH-USDT | $1201.48 | conf=75% | regime=bearish | risk=medium | SELL [Sharpe=-0.047]: return=0.000734 outweighs vol=0.00734, regime=bearish
+2026-03-04 19:07:41,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=81% | regime=sideways | risk=low | SELL [Sharpe=0.357]: return=-0.000134 outweighs vol=0.000375, regime=sideways
+2026-03-04 19:07:44,000 [INFO] Agent: SELL SOL-USDT | $14.07 | conf=95% | regime=bullish | risk=low | SELL [Sharpe=-0.131]: return=-0.000126 outweighs vol=0.000962, regime=bullish
+2026-03-04 19:07:47,000 [INFO] Agent: SELL BTC-USDT | $16523.33 | conf=65% | regime=sideways | risk=medium | SELL [Sharpe=0.768]: return=4.3e-05 outweighs vol=5.6e-05, regime=sideways
+2026-03-04 19:07:50,000 [INFO] Agent: BUY BNB-USDT | $269.73 | conf=64% | regime=bullish | risk=low | BUY [Sharpe=-0.964]: return=0.000468 outweighs vol=0.000485, regime=bullish
+2026-03-04 19:07:53,000 [INFO] Agent: BUY BNB-USDT | $270.19 | conf=91% | regime=bullish | risk=low | BUY [Sharpe=0.048]: return=0.000481 outweighs vol=0.00481, regime=bullish
+2026-03-04 19:07:56,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=79% | regime=sideways | risk=medium | SELL [Sharpe=-0.955]: return=-0.000944 outweighs vol=0.000988, regime=sideways
+2026-03-04 19:07:59,000 [INFO] Agent: BUY ETH-USDT | $1202.46 | conf=91% | regime=bearish | risk=low | BUY [Sharpe=-0.552]: return=-0.000124 outweighs vol=0.000225, regime=bearish
+2026-03-04 19:08:02,000 [INFO] Agent: BUY ADA-USDT | $0.33 | conf=61% | regime=bullish | risk=low | BUY [Sharpe=-0.251]: return=0.000529 outweighs vol=0.002108, regime=bullish
+2026-03-04 19:08:05,000 [INFO] Agent: BUY ETH-USDT | $1204.43 | conf=84% | regime=bearish | risk=low | BUY [Sharpe=0.683]: return=-0.000397 outweighs vol=0.000581, regime=bearish
+2026-03-04 19:08:08,000 [INFO] Agent: SELL SOL-USDT | $14.08 | conf=64% | regime=bullish | risk=medium | SELL [Sharpe=-0.809]: return=0.000418 outweighs vol=0.000517, regime=bullish
+2026-03-04 19:08:11,000 [INFO] Agent: BUY BNB-USDT | $270.69 | conf=79% | regime=bearish | risk=low | BUY [Sharpe=-0.296]: return=-0.000435 outweighs vol=0.00147, regime=bearish
+2026-03-04 19:08:14,000 [INFO] Agent: BUY BNB-USDT | $270.60 | conf=69% | regime=bullish | risk=low | BUY [Sharpe=-0.257]: return=0.000767 outweighs vol=0.002984, regime=bullish
+2026-03-04 19:08:17,000 [INFO] Agent: SELL BTC-USDT | $16495.10 | conf=74% | regime=sideways | risk=low | SELL [Sharpe=-0.954]: return=-0.000305 outweighs vol=0.00032, regime=sideways
+2026-03-04 19:08:20,000 [INFO] Agent: BUY ADA-USDT | $0.33 | conf=73% | regime=bullish | risk=medium | BUY [Sharpe=-0.963]: return=-0.000931 outweighs vol=0.000967, regime=bullish
+2026-03-04 19:08:23,000 [INFO] Agent: BUY SOL-USDT | $14.05 | conf=93% | regime=bearish | risk=medium | BUY [Sharpe=0.332]: return=0.000429 outweighs vol=0.001292, regime=bearish
+2026-03-04 19:08:26,000 [INFO] Agent: BUY BTC-USDT | $16475.34 | conf=93% | regime=bearish | risk=low | BUY [Sharpe=-1.013]: return=-0.00034 outweighs vol=0.000336, regime=bearish
+2026-03-04 19:08:29,000 [INFO] Agent: BUY SOL-USDT | $14.07 | conf=60% | regime=bearish | risk=low | BUY [Sharpe=0.429]: return=-6.9e-05 outweighs vol=0.000161, regime=bearish
+2026-03-04 19:08:32,000 [INFO] Agent: BUY ETH-USDT | $1205.21 | conf=75% | regime=bearish | risk=low | BUY [Sharpe=-0.098]: return=0.000569 outweighs vol=0.00569, regime=bearish
+2026-03-04 19:08:35,000 [INFO] Agent: SELL BNB-USDT | $271.05 | conf=81% | regime=bearish | risk=low | SELL [Sharpe=0.084]: return=-0.000159 outweighs vol=0.00159, regime=bearish
+2026-03-04 19:08:38,000 [INFO] Agent: SELL SOL-USDT | $14.10 | conf=85% | regime=bullish | risk=low | SELL [Sharpe=-0.504]: return=-0.000497 outweighs vol=0.000986, regime=bullish
+2026-03-04 19:08:41,000 [INFO] Agent: SELL ETH-USDT | $1204.72 | conf=65% | regime=sideways | risk=low | SELL [Sharpe=0.474]: return=-0.000394 outweighs vol=0.000831, regime=sideways
+2026-03-04 19:08:44,000 [INFO] Agent: SELL BTC-USDT | $16507.96 | conf=91% | regime=sideways | risk=low | SELL [Sharpe=-1.037]: return=-0.00039 outweighs vol=0.000376, regime=sideways
+2026-03-04 19:08:47,000 [INFO] Agent: SELL BTC-USDT | $16522.84 | conf=82% | regime=bullish | risk=low | SELL [Sharpe=-1.149]: return=0.000767 outweighs vol=0.000668, regime=bullish
+2026-03-04 19:08:50,000 [INFO] Agent: BUY ETH-USDT | $1202.40 | conf=76% | regime=bullish | risk=low | BUY [Sharpe=0.652]: return=-0.000555 outweighs vol=0.000851, regime=bullish
+2026-03-04 19:08:53,000 [INFO] Agent: SELL SOL-USDT | $14.07 | conf=80% | regime=bearish | risk=medium | SELL [Sharpe=0.709]: return=-0.000483 outweighs vol=0.000681, regime=bearish
+2026-03-04 19:08:56,000 [INFO] Agent: BUY ETH-USDT | $1202.09 | conf=91% | regime=bullish | risk=medium | BUY [Sharpe=-0.437]: return=0.000617 outweighs vol=0.001412, regime=bullish
+2026-03-04 19:08:59,000 [INFO] Agent: BUY ETH-USDT | $1202.17 | conf=89% | regime=bullish | risk=medium | BUY [Sharpe=-0.686]: return=0.000565 outweighs vol=0.000824, regime=bullish
+2026-03-04 19:09:02,000 [INFO] Agent: SELL ETH-USDT | $1200.19 | conf=76% | regime=bearish | risk=medium | SELL [Sharpe=-1.083]: return=-0.000456 outweighs vol=0.000421, regime=bearish
+2026-03-04 19:09:05,000 [INFO] Agent: SELL BNB-USDT | $270.95 | conf=65% | regime=sideways | risk=medium | SELL [Sharpe=0.688]: return=-0.000101 outweighs vol=0.000147, regime=sideways
+2026-03-04 19:09:08,000 [INFO] Agent: BUY BTC-USDT | $16493.52 | conf=74% | regime=bullish | risk=low | BUY [Sharpe=-0.112]: return=-0.001019 outweighs vol=0.009098, regime=bullish
+2026-03-04 19:09:11,000 [INFO] Agent: BUY BTC-USDT | $16498.58 | conf=73% | regime=bullish | risk=medium | BUY [Sharpe=0.21]: return=0.000213 outweighs vol=0.001014, regime=bullish
+2026-03-04 19:09:14,000 [INFO] Agent: BUY BTC-USDT | $16467.87 | conf=61% | regime=bullish | risk=low | BUY [Sharpe=-0.082]: return=0.000543 outweighs vol=0.00543, regime=bullish
+2026-03-04 19:09:17,000 [INFO] Agent: SELL SOL-USDT | $14.05 | conf=88% | regime=sideways | risk=low | SELL [Sharpe=-0.741]: return=0.000276 outweighs vol=0.000372, regime=sideways
+2026-03-04 19:09:20,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=85% | regime=sideways | risk=low | SELL [Sharpe=-1.134]: return=2.6e-05 outweighs vol=2.3e-05, regime=sideways
+2026-03-04 19:09:23,000 [INFO] Agent: BUY BTC-USDT | $16486.90 | conf=83% | regime=bullish | risk=low | BUY [Sharpe=0.023]: return=-0.000971 outweighs vol=0.00971, regime=bullish
+2026-03-04 19:09:26,000 [INFO] Agent: BUY BTC-USDT | $16480.45 | conf=60% | regime=bullish | risk=medium | BUY [Sharpe=-0.245]: return=0.000426 outweighs vol=0.001739, regime=bullish
+2026-03-04 19:09:29,000 [INFO] Agent: SELL BTC-USDT | $16461.34 | conf=83% | regime=bearish | risk=low | SELL [Sharpe=0.289]: return=0.000748 outweighs vol=0.002588, regime=bearish
+2026-03-04 19:09:32,000 [INFO] Agent: SELL ETH-USDT | $1201.02 | conf=77% | regime=sideways | risk=medium | SELL [Sharpe=0.386]: return=-0.000732 outweighs vol=0.001896, regime=sideways
+2026-03-04 19:09:35,000 [INFO] Agent: SELL BNB-USDT | $271.35 | conf=69% | regime=bearish | risk=low | SELL [Sharpe=-0.01]: return=-0.000198 outweighs vol=0.00198, regime=bearish
+2026-03-04 19:09:38,000 [INFO] Agent: BUY SOL-USDT | $14.08 | conf=82% | regime=sideways | risk=medium | BUY [Sharpe=-0.695]: return=0.000317 outweighs vol=0.000456, regime=sideways
+2026-03-04 19:09:41,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=69% | regime=bullish | risk=low | SELL [Sharpe=-0.471]: return=-0.000952 outweighs vol=0.002021, regime=bullish
+2026-03-04 19:09:44,000 [INFO] Agent: SELL BNB-USDT | $271.89 | conf=80% | regime=bullish | risk=medium | SELL [Sharpe=-0.338]: return=-0.000162 outweighs vol=0.000479, regime=bullish
+2026-03-04 19:09:47,000 [INFO] Agent: BUY BNB-USDT | $271.59 | conf=92% | regime=bullish | risk=medium | BUY [Sharpe=-0.247]: return=-0.000257 outweighs vol=0.00104, regime=bullish
+2026-03-04 19:09:50,000 [INFO] Agent: BUY BNB-USDT | $271.68 | conf=73% | regime=bearish | risk=medium | BUY [Sharpe=-0.814]: return=0.000333 outweighs vol=0.000409, regime=bearish
+2026-03-04 19:09:53,000 [INFO] Agent: SELL BTC-USDT | $16489.38 | conf=83% | regime=bearish | risk=medium | SELL [Sharpe=-1.09]: return=-0.000506 outweighs vol=0.000464, regime=bearish
+2026-03-04 19:09:56,000 [INFO] Agent: BUY ETH-USDT | $1198.90 | conf=62% | regime=bearish | risk=low | BUY [Sharpe=0.031]: return=-0.0007 outweighs vol=0.007, regime=bearish
+2026-03-04 19:09:59,000 [INFO] Agent: SELL ETH-USDT | $1197.45 | conf=62% | regime=sideways | risk=low | SELL [Sharpe=0.65]: return=0.000751 outweighs vol=0.001155, regime=sideways
+2026-03-04 19:10:02,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=61% | regime=bearish | risk=low | SELL [Sharpe=-0.251]: return=-0.001057 outweighs vol=0.004211, regime=bearish
+2026-03-04 19:10:05,000 [INFO] Agent: SELL SOL-USDT | $14.07 | conf=73% | regime=bearish | risk=medium | SELL [Sharpe=-1.008]: return=-0.000167 outweighs vol=0.000166, regime=bearish
+2026-03-04 19:10:08,000 [INFO] Agent: SELL BTC-USDT | $16470.82 | conf=60% | regime=bullish | risk=medium | SELL [Sharpe=-0.988]: return=-8.8e-05 outweighs vol=8.9e-05, regime=bullish
+2026-03-04 19:10:11,000 [INFO] Agent: BUY ETH-USDT | $1195.78 | conf=79% | regime=bullish | risk=medium | BUY [Sharpe=-0.379]: return=-0.000565 outweighs vol=0.001491, regime=bullish
+2026-03-04 19:10:14,000 [INFO] Agent: SELL SOL-USDT | $14.07 | conf=94% | regime=bearish | risk=medium | SELL [Sharpe=-0.58]: return=0.000767 outweighs vol=0.001322, regime=bearish
+2026-03-04 19:10:17,000 [INFO] Agent: SELL ETH-USDT | $1196.49 | conf=82% | regime=bullish | risk=medium | SELL [Sharpe=-0.599]: return=4e-05 outweighs vol=6.7e-05, regime=bullish
+2026-03-04 19:10:20,000 [INFO] Agent: BUY SOL-USDT | $14.09 | conf=66% | regime=sideways | risk=low | BUY [Sharpe=-0.193]: return=0.000752 outweighs vol=0.003896, regime=sideways
+2026-03-04 19:10:23,000 [INFO] Agent: BUY BTC-USDT | $16472.82 | conf=66% | regime=bearish | risk=low | BUY [Sharpe=0.328]: return=-0.000274 outweighs vol=0.000835, regime=bearish
+2026-03-04 19:10:26,000 [INFO] Agent: BUY SOL-USDT | $14.12 | conf=72% | regime=bullish | risk=low | BUY [Sharpe=-0.291]: return=-0.000239 outweighs vol=0.000821, regime=bullish
+2026-03-04 19:10:29,000 [INFO] Agent: SELL BTC-USDT | $16486.77 | conf=80% | regime=bullish | risk=low | SELL [Sharpe=-0.945]: return=-0.00084 outweighs vol=0.000889, regime=bullish
+2026-03-04 19:10:32,000 [INFO] Agent: BUY SOL-USDT | $14.11 | conf=71% | regime=sideways | risk=low | BUY [Sharpe=-0.922]: return=-0.001082 outweighs vol=0.001174, regime=sideways
+2026-03-04 19:10:35,000 [INFO] Agent: BUY ADA-USDT | $0.33 | conf=94% | regime=sideways | risk=low | BUY [Sharpe=-0.787]: return=0.000404 outweighs vol=0.000513, regime=sideways
+2026-03-04 19:10:38,000 [INFO] Agent: SELL BTC-USDT | $16519.47 | conf=71% | regime=sideways | risk=medium | SELL [Sharpe=-0.202]: return=0.000543 outweighs vol=0.002688, regime=sideways
+2026-03-04 19:10:41,000 [INFO] Agent: BUY ETH-USDT | $1198.52 | conf=95% | regime=bearish | risk=low | BUY [Sharpe=0.7]: return=-0.001061 outweighs vol=0.001516, regime=bearish
+2026-03-04 19:10:44,000 [INFO] Agent: BUY BNB-USDT | $271.67 | conf=68% | regime=bullish | risk=low | BUY [Sharpe=0.407]: return=-0.000237 outweighs vol=0.000582, regime=bullish
+2026-03-04 19:10:47,000 [INFO] Agent: BUY ETH-USDT | $1200.88 | conf=60% | regime=bearish | risk=medium | BUY [Sharpe=-0.935]: return=-0.000423 outweighs vol=0.000452, regime=bearish
+2026-03-04 19:10:50,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=66% | regime=bearish | risk=medium | SELL [Sharpe=-0.741]: return=-0.000389 outweighs vol=0.000525, regime=bearish
+2026-03-04 19:10:53,000 [INFO] Agent: BUY BTC-USDT | $16518.54 | conf=84% | regime=sideways | risk=low | BUY [Sharpe=-0.288]: return=0.000761 outweighs vol=0.002642, regime=sideways
+2026-03-04 19:10:56,000 [INFO] Agent: ============================================================
+2026-03-04 19:10:59,000 [INFO] Agent: PORTFOLIO SUMMARY (decision #100)
+2026-03-04 19:11:02,000 [INFO] Agent: Value : $100,845.12
+2026-03-04 19:11:05,000 [INFO] Agent: Return : 0.85%
+2026-03-04 19:11:08,000 [INFO] Agent: Cash : $86,257.40
+2026-03-04 19:11:11,000 [INFO] Agent: Trades : 4 (buys=4, sells=1)
+2026-03-04 19:11:14,000 [INFO] Agent: ============================================================
+2026-03-04 19:11:17,000 [INFO] Agent: BUY BTC-USDT | $16526.06 | conf=83% | regime=bullish | risk=low | BUY [Sharpe=-0.371]: return=-0.000277 outweighs vol=0.000747, regime=bullish
+2026-03-04 19:11:20,000 [INFO] Agent: SELL BNB-USDT | $271.86 | conf=88% | regime=bullish | risk=low | SELL [Sharpe=-0.728]: return=-0.000632 outweighs vol=0.000868, regime=bullish
+2026-03-04 19:11:23,000 [INFO] Agent: BUY BTC-USDT | $16535.96 | conf=70% | regime=bullish | risk=medium | BUY [Sharpe=-0.188]: return=0.000111 outweighs vol=0.00059, regime=bullish
+2026-03-04 19:11:26,000 [INFO] Agent: SELL ETH-USDT | $1201.26 | conf=73% | regime=sideways | risk=low | SELL [Sharpe=0.256]: return=-0.000609 outweighs vol=0.002379, regime=sideways
+2026-03-04 19:11:29,000 [INFO] Agent: BUY SOL-USDT | $14.13 | conf=90% | regime=bullish | risk=low | BUY [Sharpe=-0.865]: return=-0.000945 outweighs vol=0.001092, regime=bullish
+2026-03-04 19:11:32,000 [INFO] Agent: SELL BNB-USDT | $271.97 | conf=76% | regime=bullish | risk=low | SELL [Sharpe=0.465]: return=0.000171 outweighs vol=0.000368, regime=bullish
+2026-03-04 19:11:35,000 [INFO] Agent: BUY ADA-USDT | $0.33 | conf=87% | regime=bearish | risk=low | BUY [Sharpe=0.676]: return=-0.000462 outweighs vol=0.000683, regime=bearish
+2026-03-04 19:11:38,000 [INFO] Agent: BUY BTC-USDT | $16545.99 | conf=76% | regime=bearish | risk=low | BUY [Sharpe=-0.717]: return=0.000732 outweighs vol=0.001021, regime=bearish
+2026-03-04 19:11:41,000 [INFO] Agent: SELL BTC-USDT | $16521.39 | conf=79% | regime=bullish | risk=medium | SELL [Sharpe=0.36]: return=-0.000444 outweighs vol=0.001233, regime=bullish
+2026-03-04 19:11:44,000 [INFO] Agent: BUY ADA-USDT | $0.33 | conf=70% | regime=bearish | risk=low | BUY [Sharpe=-0.343]: return=-0.000296 outweighs vol=0.000863, regime=bearish
+2026-03-04 19:11:47,000 [INFO] Agent: BUY BNB-USDT | $272.45 | conf=75% | regime=bullish | risk=medium | BUY [Sharpe=-0.819]: return=-0.00047 outweighs vol=0.000574, regime=bullish
+2026-03-04 19:11:50,000 [INFO] Agent: BUY BTC-USDT | $16498.46 | conf=94% | regime=bearish | risk=low | BUY [Sharpe=-0.117]: return=-0.000721 outweighs vol=0.006162, regime=bearish
+2026-03-04 19:11:53,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=75% | regime=bullish | risk=low | SELL [Sharpe=-0.722]: return=-0.000692 outweighs vol=0.000958, regime=bullish
+2026-03-04 19:11:56,000 [INFO] Agent: BUY ETH-USDT | $1203.17 | conf=61% | regime=sideways | risk=low | BUY [Sharpe=-1.029]: return=0.000492 outweighs vol=0.000478, regime=sideways
+2026-03-04 19:11:59,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=92% | regime=bullish | risk=low | SELL [Sharpe=0.488]: return=0.000118 outweighs vol=0.000242, regime=bullish
+2026-03-04 19:12:02,000 [INFO] Agent: BUY ADA-USDT | $0.33 | conf=70% | regime=bearish | risk=medium | BUY [Sharpe=-1.178]: return=0.000726 outweighs vol=0.000616, regime=bearish
+2026-03-04 19:12:05,000 [INFO] Agent: BUY BTC-USDT | $16510.07 | conf=84% | regime=bullish | risk=low | BUY [Sharpe=-0.461]: return=-0.000717 outweighs vol=0.001555, regime=bullish
+2026-03-04 19:12:08,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=92% | regime=sideways | risk=low | SELL [Sharpe=0.159]: return=0.000603 outweighs vol=0.003792, regime=sideways
+2026-03-04 19:12:11,000 [INFO] Agent: BUY ETH-USDT | $1205.38 | conf=60% | regime=bullish | risk=medium | BUY [Sharpe=0.614]: return=0.000245 outweighs vol=0.000399, regime=bullish
+2026-03-04 19:12:14,000 [INFO] Agent: BUY SOL-USDT | $14.12 | conf=80% | regime=bearish | risk=medium | BUY [Sharpe=-0.084]: return=-0.000214 outweighs vol=0.00214, regime=bearish
+2026-03-04 19:12:17,000 [INFO] Agent: SELL ETH-USDT | $1207.10 | conf=73% | regime=bearish | risk=low | SELL [Sharpe=0.481]: return=-0.000883 outweighs vol=0.001836, regime=bearish
+2026-03-04 19:12:20,000 [INFO] Agent: SELL BNB-USDT | $272.18 | conf=95% | regime=bullish | risk=medium | SELL [Sharpe=-1.138]: return=0.000358 outweighs vol=0.000315, regime=bullish
+2026-03-04 19:12:23,000 [INFO] Agent: BUY BTC-USDT | $16536.24 | conf=76% | regime=bearish | risk=medium | BUY [Sharpe=-0.435]: return=0.000659 outweighs vol=0.001515, regime=bearish
+2026-03-04 19:12:26,000 [INFO] Agent: SELL SOL-USDT | $14.12 | conf=73% | regime=bullish | risk=low | SELL [Sharpe=0.38]: return=-0.000637 outweighs vol=0.001676, regime=bullish
+2026-03-04 19:12:29,000 [INFO] Agent: SELL ETH-USDT | $1208.19 | conf=64% | regime=sideways | risk=medium | SELL [Sharpe=-0.686]: return=-0.000773 outweighs vol=0.001127, regime=sideways
+2026-03-04 19:12:32,000 [INFO] Agent: BUY BTC-USDT | $16523.66 | conf=94% | regime=bullish | risk=medium | BUY [Sharpe=-1.2]: return=0.000752 outweighs vol=0.000627, regime=bullish
+2026-03-04 19:12:35,000 [INFO] Agent: BUY ETH-USDT | $1206.88 | conf=67% | regime=bullish | risk=low | BUY [Sharpe=0.629]: return=-0.000305 outweighs vol=0.000485, regime=bullish
+2026-03-04 19:12:38,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=78% | regime=sideways | risk=low | SELL [Sharpe=0.728]: return=0.000164 outweighs vol=0.000225, regime=sideways
+2026-03-04 19:12:41,000 [INFO] Agent: SELL BNB-USDT | $272.59 | conf=71% | regime=bearish | risk=low | SELL [Sharpe=-0.259]: return=2.3e-05 outweighs vol=8.9e-05, regime=bearish
+2026-03-04 19:12:44,000 [INFO] Agent: SELL ETH-USDT | $1206.85 | conf=75% | regime=bullish | risk=medium | SELL [Sharpe=-0.882]: return=-0.00095 outweighs vol=0.001077, regime=bullish
+2026-03-04 19:12:47,000 [INFO] Agent: BUY ETH-USDT | $1209.19 | conf=60% | regime=bullish | risk=low | BUY [Sharpe=-0.804]: return=0.000647 outweighs vol=0.000805, regime=bullish
+2026-03-04 19:12:50,000 [INFO] Agent: BUY ETH-USDT | $1210.61 | conf=67% | regime=sideways | risk=medium | BUY [Sharpe=-0.396]: return=0.000257 outweighs vol=0.000649, regime=sideways
+2026-03-04 19:12:53,000 [INFO] Agent: SELL BTC-USDT | $16532.05 | conf=75% | regime=bullish | risk=medium | SELL [Sharpe=-0.957]: return=0.000525 outweighs vol=0.000549, regime=bullish
+2026-03-04 19:12:56,000 [INFO] Agent: BUY ETH-USDT | $1210.58 | conf=95% | regime=bearish | risk=low | BUY [Sharpe=0.155]: return=-0.000329 outweighs vol=0.002123, regime=bearish
+2026-03-04 19:12:59,000 [INFO] Agent: BUY BNB-USDT | $272.22 | conf=85% | regime=bearish | risk=low | BUY [Sharpe=0.608]: return=0.000534 outweighs vol=0.000878, regime=bearish
+2026-03-04 19:13:02,000 [INFO] Agent: SELL SOL-USDT | $14.12 | conf=69% | regime=sideways | risk=medium | SELL [Sharpe=-0.776]: return=-0.001098 outweighs vol=0.001415, regime=sideways
+2026-03-04 19:13:05,000 [INFO] Agent: BUY BNB-USDT | $272.25 | conf=80% | regime=sideways | risk=medium | BUY [Sharpe=0.334]: return=0.00046 outweighs vol=0.001377, regime=sideways
+2026-03-04 19:13:08,000 [INFO] Agent: BUY BNB-USDT | $272.63 | conf=86% | regime=bullish | risk=low | BUY [Sharpe=0.706]: return=-0.000953 outweighs vol=0.00135, regime=bullish
+2026-03-04 19:13:11,000 [INFO] Agent: BUY BNB-USDT | $272.21 | conf=82% | regime=bearish | risk=medium | BUY [Sharpe=-0.575]: return=0.000482 outweighs vol=0.000838, regime=bearish
+2026-03-04 19:13:14,000 [INFO] Agent: SELL ETH-USDT | $1209.16 | conf=68% | regime=bearish | risk=medium | SELL [Sharpe=0.078]: return=-0.000162 outweighs vol=0.00162, regime=bearish
+2026-03-04 19:13:17,000 [INFO] Agent: SELL BTC-USDT | $16548.37 | conf=75% | regime=bullish | risk=medium | SELL [Sharpe=0.656]: return=0.000764 outweighs vol=0.001165, regime=bullish
+2026-03-04 19:13:20,000 [INFO] Agent: BUY SOL-USDT | $14.12 | conf=68% | regime=bearish | risk=medium | BUY [Sharpe=-0.796]: return=0.000342 outweighs vol=0.00043, regime=bearish
+2026-03-04 19:13:23,000 [INFO] Agent: BUY ETH-USDT | $1210.67 | conf=64% | regime=sideways | risk=medium | BUY [Sharpe=-0.355]: return=0.000273 outweighs vol=0.000769, regime=sideways
+2026-03-04 19:13:26,000 [INFO] Agent: SELL SOL-USDT | $14.10 | conf=95% | regime=bearish | risk=low | SELL [Sharpe=0.471]: return=0.000473 outweighs vol=0.001004, regime=bearish
+2026-03-04 19:13:29,000 [INFO] Agent: BUY BTC-USDT | $16575.54 | conf=93% | regime=bearish | risk=medium | BUY [Sharpe=0.769]: return=-0.001074 outweighs vol=0.001397, regime=bearish
+2026-03-04 19:13:32,000 [INFO] Agent: SELL ETH-USDT | $1212.71 | conf=86% | regime=bullish | risk=low | SELL [Sharpe=-0.169]: return=-0.000298 outweighs vol=0.001763, regime=bullish
+2026-03-04 19:13:35,000 [INFO] Agent: BUY SOL-USDT | $14.12 | conf=86% | regime=bullish | risk=medium | BUY [Sharpe=-0.959]: return=-0.000817 outweighs vol=0.000852, regime=bullish
+2026-03-04 19:13:38,000 [INFO] Agent: SELL SOL-USDT | $14.11 | conf=81% | regime=bullish | risk=low | SELL [Sharpe=-0.312]: return=-0.000315 outweighs vol=0.00101, regime=bullish
+2026-03-04 19:13:41,000 [INFO] Agent: BUY BNB-USDT | $271.72 | conf=88% | regime=bullish | risk=medium | BUY [Sharpe=-0.226]: return=0.000346 outweighs vol=0.001531, regime=bullish
+2026-03-04 19:13:44,000 [INFO] Agent: SELL SOL-USDT | $14.13 | conf=87% | regime=bullish | risk=medium | SELL [Sharpe=-1.145]: return=-0.000705 outweighs vol=0.000616, regime=bullish
+2026-03-04 19:13:47,000 [INFO] Agent: BUY BTC-USDT | $16575.68 | conf=72% | regime=sideways | risk=medium | BUY [Sharpe=0.154]: return=-0.000972 outweighs vol=0.006312, regime=sideways
+2026-03-04 19:13:50,000 [INFO] Agent: SELL BNB-USDT | $271.56 | conf=87% | regime=sideways | risk=low | SELL [Sharpe=-1.104]: return=-0.000994 outweighs vol=0.0009, regime=sideways
+2026-03-04 19:13:53,000 [INFO] Agent: SELL SOL-USDT | $14.16 | conf=88% | regime=sideways | risk=medium | SELL [Sharpe=-0.987]: return=0.000733 outweighs vol=0.000743, regime=sideways
+2026-03-04 19:13:56,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=90% | regime=bearish | risk=medium | SELL [Sharpe=0.082]: return=-5e-05 outweighs vol=0.0005, regime=bearish
+2026-03-04 19:13:59,000 [INFO] Agent: BUY ETH-USDT | $1210.70 | conf=90% | regime=sideways | risk=low | BUY [Sharpe=-0.461]: return=0.000351 outweighs vol=0.000761, regime=sideways
+2026-03-04 19:14:02,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=69% | regime=bearish | risk=medium | SELL [Sharpe=-0.297]: return=-0.000599 outweighs vol=0.002017, regime=bearish
+2026-03-04 19:14:05,000 [INFO] Agent: SELL SOL-USDT | $14.17 | conf=67% | regime=bullish | risk=medium | SELL [Sharpe=-0.038]: return=-0.00052 outweighs vol=0.0052, regime=bullish
+2026-03-04 19:14:08,000 [INFO] Agent: BUY BNB-USDT | $271.23 | conf=69% | regime=bullish | risk=low | BUY [Sharpe=0.008]: return=0.000594 outweighs vol=0.00594, regime=bullish
+2026-03-04 19:14:11,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=64% | regime=sideways | risk=medium | SELL [Sharpe=0.728]: return=-0.00088 outweighs vol=0.001209, regime=sideways
+2026-03-04 19:14:14,000 [INFO] Agent: BUY BNB-USDT | $271.13 | conf=65% | regime=bullish | risk=medium | BUY [Sharpe=-0.41]: return=-0.000659 outweighs vol=0.001607, regime=bullish
+2026-03-04 19:14:17,000 [INFO] Agent: SELL BNB-USDT | $270.80 | conf=70% | regime=bearish | risk=medium | SELL [Sharpe=-0.004]: return=9.4e-05 outweighs vol=0.00094, regime=bearish
+2026-03-04 19:14:20,000 [INFO] Agent: BUY SOL-USDT | $14.17 | conf=62% | regime=bullish | risk=medium | BUY [Sharpe=0.098]: return=0.000692 outweighs vol=0.00692, regime=bullish
+2026-03-04 19:14:23,000 [INFO] Agent: SELL ETH-USDT | $1212.95 | conf=87% | regime=bullish | risk=medium | SELL [Sharpe=0.348]: return=0.000325 outweighs vol=0.000934, regime=bullish
+2026-03-04 19:14:26,000 [INFO] Agent: BUY ADA-USDT | $0.33 | conf=70% | regime=bearish | risk=medium | BUY [Sharpe=0.346]: return=0.000242 outweighs vol=0.000699, regime=bearish
+2026-03-04 19:14:29,000 [INFO] Agent: SELL SOL-USDT | $14.16 | conf=92% | regime=sideways | risk=low | SELL [Sharpe=0.383]: return=0.000516 outweighs vol=0.001347, regime=sideways
+2026-03-04 19:14:32,000 [INFO] Agent: SELL ETH-USDT | $1213.61 | conf=93% | regime=sideways | risk=low | SELL [Sharpe=0.141]: return=-0.000875 outweighs vol=0.006206, regime=sideways
+2026-03-04 19:14:35,000 [INFO] Agent: SELL BTC-USDT | $16591.54 | conf=75% | regime=bullish | risk=medium | SELL [Sharpe=-0.758]: return=-0.00109 outweighs vol=0.001438, regime=bullish
+2026-03-04 19:14:38,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=82% | regime=bullish | risk=medium | SELL [Sharpe=0.623]: return=-0.000188 outweighs vol=0.000302, regime=bullish
+2026-03-04 19:14:41,000 [INFO] Agent: SELL SOL-USDT | $14.14 | conf=69% | regime=bullish | risk=medium | SELL [Sharpe=0.135]: return=4e-05 outweighs vol=0.000296, regime=bullish
+2026-03-04 19:14:44,000 [INFO] Agent: SELL BTC-USDT | $16560.95 | conf=63% | regime=bearish | risk=low | SELL [Sharpe=0.456]: return=-6.1e-05 outweighs vol=0.000134, regime=bearish
+2026-03-04 19:14:47,000 [INFO] Agent: SELL BTC-USDT | $16537.02 | conf=66% | regime=bearish | risk=medium | SELL [Sharpe=-1.099]: return=0.0004 outweighs vol=0.000364, regime=bearish
+2026-03-04 19:14:50,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=79% | regime=bullish | risk=low | SELL [Sharpe=-0.196]: return=0.000362 outweighs vol=0.001847, regime=bullish
+2026-03-04 19:14:53,000 [INFO] Agent: BUY ETH-USDT | $1211.19 | conf=92% | regime=sideways | risk=low | BUY [Sharpe=0.659]: return=0.000693 outweighs vol=0.001052, regime=sideways
+2026-03-04 19:14:56,000 [INFO] Agent: BUY BTC-USDT | $16531.54 | conf=66% | regime=bullish | risk=low | BUY [Sharpe=-0.515]: return=4.5e-05 outweighs vol=8.7e-05, regime=bullish
+2026-03-04 19:14:59,000 [INFO] Agent: SELL BNB-USDT | $270.60 | conf=76% | regime=bearish | risk=low | SELL [Sharpe=-0.604]: return=-0.00085 outweighs vol=0.001407, regime=bearish
+2026-03-04 19:15:02,000 [INFO] Agent: BUY SOL-USDT | $14.15 | conf=91% | regime=bearish | risk=medium | BUY [Sharpe=-1.167]: return=-0.000558 outweighs vol=0.000478, regime=bearish
+2026-03-04 19:15:05,000 [INFO] Agent: BUY BTC-USDT | $16529.85 | conf=82% | regime=bullish | risk=medium | BUY [Sharpe=0.134]: return=-0.000483 outweighs vol=0.003604, regime=bullish
+2026-03-04 19:15:08,000 [INFO] Agent: SELL SOL-USDT | $14.13 | conf=73% | regime=sideways | risk=medium | SELL [Sharpe=-0.36]: return=0.000492 outweighs vol=0.001367, regime=sideways
+2026-03-04 19:15:11,000 [INFO] Agent: BUY BTC-USDT | $16532.60 | conf=71% | regime=bearish | risk=medium | BUY [Sharpe=-0.4]: return=-0.000979 outweighs vol=0.002448, regime=bearish
+2026-03-04 19:15:14,000 [INFO] Agent: SELL SOL-USDT | $14.10 | conf=64% | regime=bearish | risk=low | SELL [Sharpe=-0.15]: return=0.000382 outweighs vol=0.002547, regime=bearish
+2026-03-04 19:15:17,000 [INFO] Agent: BUY ETH-USDT | $1211.83 | conf=71% | regime=bullish | risk=low | BUY [Sharpe=-0.71]: return=-0.000142 outweighs vol=0.0002, regime=bullish
+2026-03-04 19:15:20,000 [INFO] Agent: BUY BTC-USDT | $16513.97 | conf=63% | regime=bullish | risk=medium | BUY [Sharpe=0.617]: return=0.000582 outweighs vol=0.000943, regime=bullish
+2026-03-04 19:15:23,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=75% | regime=bearish | risk=medium | SELL [Sharpe=-0.491]: return=0.00062 outweighs vol=0.001263, regime=bearish
+2026-03-04 19:15:26,000 [INFO] Agent: SELL BNB-USDT | $270.81 | conf=80% | regime=bearish | risk=medium | SELL [Sharpe=-1.151]: return=-0.000726 outweighs vol=0.000631, regime=bearish
+2026-03-04 19:15:29,000 [INFO] Agent: SELL BNB-USDT | $271.06 | conf=75% | regime=bearish | risk=low | SELL [Sharpe=0.574]: return=-0.000439 outweighs vol=0.000765, regime=bearish
+2026-03-04 19:15:32,000 [INFO] Agent: BUY SOL-USDT | $14.13 | conf=80% | regime=bearish | risk=low | BUY [Sharpe=0.658]: return=0.00036 outweighs vol=0.000547, regime=bearish
+2026-03-04 19:15:35,000 [INFO] Agent: BUY BTC-USDT | $16537.87 | conf=84% | regime=bullish | risk=medium | BUY [Sharpe=0.606]: return=-0.000638 outweighs vol=0.001053, regime=bullish
+2026-03-04 19:15:38,000 [INFO] Agent: SELL ETH-USDT | $1210.30 | conf=78% | regime=bullish | risk=low | SELL [Sharpe=0.587]: return=-0.000733 outweighs vol=0.001249, regime=bullish
+2026-03-04 19:15:41,000 [INFO] Agent: SELL BTC-USDT | $16508.21 | conf=92% | regime=bearish | risk=low | SELL [Sharpe=-0.842]: return=-0.000686 outweighs vol=0.000815, regime=bearish
+2026-03-04 19:15:44,000 [INFO] Agent: SELL BNB-USDT | $271.50 | conf=79% | regime=bullish | risk=low | SELL [Sharpe=0.502]: return=-0.000348 outweighs vol=0.000693, regime=bullish
+2026-03-04 19:15:47,000 [INFO] Agent: SELL BNB-USDT | $271.09 | conf=74% | regime=sideways | risk=low | SELL [Sharpe=0.709]: return=-0.000867 outweighs vol=0.001223, regime=sideways
+2026-03-04 19:15:50,000 [INFO] Agent: SELL BNB-USDT | $270.57 | conf=64% | regime=sideways | risk=medium | SELL [Sharpe=0.408]: return=-0.000286 outweighs vol=0.000701, regime=sideways
+2026-03-04 19:15:53,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=79% | regime=bearish | risk=medium | SELL [Sharpe=-0.619]: return=-0.000312 outweighs vol=0.000504, regime=bearish
+2026-03-04 19:15:56,000 [INFO] Agent: BUY BTC-USDT | $16527.30 | conf=86% | regime=sideways | risk=medium | BUY [Sharpe=0.606]: return=0.000365 outweighs vol=0.000602, regime=sideways
+2026-03-04 19:15:59,000 [INFO] Agent: BUY SOL-USDT | $14.11 | conf=63% | regime=bearish | risk=low | BUY [Sharpe=0.153]: return=0.000794 outweighs vol=0.00519, regime=bearish
+2026-03-04 19:16:02,000 [INFO] Agent: BUY ADA-USDT | $0.33 | conf=74% | regime=bearish | risk=medium | BUY [Sharpe=-0.696]: return=-7.8e-05 outweighs vol=0.000112, regime=bearish
+2026-03-04 19:16:05,000 [INFO] Agent: BUY BTC-USDT | $16535.35 | conf=74% | regime=bearish | risk=low | BUY [Sharpe=-0.83]: return=-2.2e-05 outweighs vol=2.7e-05, regime=bearish
+2026-03-04 19:16:08,000 [INFO] Agent: BUY ADA-USDT | $0.33 | conf=73% | regime=bullish | risk=low | BUY [Sharpe=0.533]: return=-0.000828 outweighs vol=0.001553, regime=bullish
+2026-03-04 19:16:11,000 [INFO] Agent: SELL BNB-USDT | $270.73 | conf=62% | regime=bullish | risk=medium | SELL [Sharpe=0.112]: return=-0.000309 outweighs vol=0.002759, regime=bullish
+2026-03-04 19:16:14,000 [INFO] Agent: BUY ADA-USDT | $0.33 | conf=63% | regime=bullish | risk=low | BUY [Sharpe=0.418]: return=-4e-06 outweighs vol=1e-05, regime=bullish
+2026-03-04 19:16:17,000 [INFO] Agent: ============================================================
+2026-03-04 19:16:20,000 [INFO] Agent: PORTFOLIO SUMMARY (decision #200)
+2026-03-04 19:16:23,000 [INFO] Agent: Value : $101,476.39
+2026-03-04 19:16:26,000 [INFO] Agent: Return : 1.48%
+2026-03-04 19:16:29,000 [INFO] Agent: Cash : $85,215.36
+2026-03-04 19:16:32,000 [INFO] Agent: Trades : 3 (buys=2, sells=1)
+2026-03-04 19:16:35,000 [INFO] Agent: ============================================================
+2026-03-04 19:16:38,000 [INFO] Agent: SELL ETH-USDT | $1209.93 | conf=91% | regime=sideways | risk=low | SELL [Sharpe=-0.358]: return=0.00043 outweighs vol=0.001201, regime=sideways
+2026-03-04 19:16:41,000 [INFO] Agent: SELL BNB-USDT | $270.93 | conf=72% | regime=bearish | risk=medium | SELL [Sharpe=-0.787]: return=-0.000339 outweighs vol=0.000431, regime=bearish
+2026-03-04 19:16:44,000 [INFO] Agent: BUY BTC-USDT | $16533.85 | conf=86% | regime=sideways | risk=medium | BUY [Sharpe=0.795]: return=0.000463 outweighs vol=0.000582, regime=sideways
+2026-03-04 19:16:47,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=89% | regime=bullish | risk=medium | SELL [Sharpe=0.617]: return=-0.00064 outweighs vol=0.001037, regime=bullish
+2026-03-04 19:16:50,000 [INFO] Agent: BUY BNB-USDT | $270.41 | conf=68% | regime=bearish | risk=medium | BUY [Sharpe=-0.579]: return=-0.000175 outweighs vol=0.000302, regime=bearish
+2026-03-04 19:16:53,000 [INFO] Agent: SELL ETH-USDT | $1209.90 | conf=90% | regime=sideways | risk=low | SELL [Sharpe=-0.17]: return=-0.000882 outweighs vol=0.005188, regime=sideways
+2026-03-04 19:16:56,000 [INFO] Agent: BUY ETH-USDT | $1207.49 | conf=85% | regime=sideways | risk=medium | BUY [Sharpe=-0.875]: return=-0.000988 outweighs vol=0.001129, regime=sideways
+2026-03-04 19:16:59,000 [INFO] Agent: SELL ETH-USDT | $1209.81 | conf=67% | regime=bearish | risk=medium | SELL [Sharpe=-0.798]: return=0.000229 outweighs vol=0.000287, regime=bearish
+2026-03-04 19:17:02,000 [INFO] Agent: BUY SOL-USDT | $14.11 | conf=78% | regime=bullish | risk=medium | BUY [Sharpe=-0.247]: return=-0.00084 outweighs vol=0.003401, regime=bullish
+2026-03-04 19:17:05,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=85% | regime=sideways | risk=medium | SELL [Sharpe=0.605]: return=-3e-05 outweighs vol=5e-05, regime=sideways
+2026-03-04 19:17:08,000 [INFO] Agent: BUY ETH-USDT | $1208.26 | conf=77% | regime=bearish | risk=medium | BUY [Sharpe=-0.785]: return=0.000242 outweighs vol=0.000308, regime=bearish
+2026-03-04 19:17:11,000 [INFO] Agent: BUY ETH-USDT | $1209.63 | conf=64% | regime=bullish | risk=medium | BUY [Sharpe=-0.751]: return=-0.00061 outweighs vol=0.000812, regime=bullish
+2026-03-04 19:17:14,000 [INFO] Agent: SELL BNB-USDT | $270.24 | conf=73% | regime=bullish | risk=medium | SELL [Sharpe=-1.125]: return=-0.000345 outweighs vol=0.000307, regime=bullish
+2026-03-04 19:17:17,000 [INFO] Agent: SELL ETH-USDT | $1210.98 | conf=82% | regime=sideways | risk=low | SELL [Sharpe=0.612]: return=0.00049 outweighs vol=0.000801, regime=sideways
+2026-03-04 19:17:20,000 [INFO] Agent: SELL BNB-USDT | $270.53 | conf=92% | regime=bearish | risk=medium | SELL [Sharpe=-0.84]: return=0.000363 outweighs vol=0.000432, regime=bearish
+2026-03-04 19:17:23,000 [INFO] Agent: SELL BTC-USDT | $16526.92 | conf=80% | regime=bullish | risk=low | SELL [Sharpe=0.394]: return=-0.000206 outweighs vol=0.000523, regime=bullish
+2026-03-04 19:17:26,000 [INFO] Agent: BUY SOL-USDT | $14.09 | conf=71% | regime=bullish | risk=medium | BUY [Sharpe=0.556]: return=0.000278 outweighs vol=0.0005, regime=bullish
+2026-03-04 19:17:29,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=88% | regime=bearish | risk=low | SELL [Sharpe=-0.269]: return=-0.000947 outweighs vol=0.00352, regime=bearish
+2026-03-04 19:17:32,000 [INFO] Agent: BUY ADA-USDT | $0.33 | conf=92% | regime=bullish | risk=low | BUY [Sharpe=-0.395]: return=-0.000447 outweighs vol=0.001132, regime=bullish
+2026-03-04 19:17:35,000 [INFO] Agent: BUY ETH-USDT | $1209.76 | conf=76% | regime=bearish | risk=medium | BUY [Sharpe=-0.384]: return=0.00049 outweighs vol=0.001276, regime=bearish
+2026-03-04 19:17:38,000 [INFO] Agent: SELL BNB-USDT | $270.55 | conf=82% | regime=bearish | risk=medium | SELL [Sharpe=0.345]: return=-0.000234 outweighs vol=0.000678, regime=bearish
+2026-03-04 19:17:41,000 [INFO] Agent: BUY SOL-USDT | $14.06 | conf=78% | regime=sideways | risk=low | BUY [Sharpe=-0.673]: return=-0.000736 outweighs vol=0.001094, regime=sideways
+2026-03-04 19:17:44,000 [INFO] Agent: BUY ETH-USDT | $1209.49 | conf=85% | regime=sideways | risk=medium | BUY [Sharpe=0.568]: return=-0.0004 outweighs vol=0.000704, regime=sideways
+2026-03-04 19:17:47,000 [INFO] Agent: BUY BNB-USDT | $271.03 | conf=93% | regime=sideways | risk=low | BUY [Sharpe=0.586]: return=-7.5e-05 outweighs vol=0.000128, regime=sideways
+2026-03-04 19:17:50,000 [INFO] Agent: SELL ETH-USDT | $1208.96 | conf=95% | regime=bearish | risk=medium | SELL [Sharpe=-0.456]: return=-0.000128 outweighs vol=0.000281, regime=bearish
+2026-03-04 19:17:53,000 [INFO] Agent: SELL BTC-USDT | $16553.67 | conf=60% | regime=bullish | risk=low | SELL [Sharpe=-0.071]: return=-0.000222 outweighs vol=0.00222, regime=bullish
+2026-03-04 19:17:56,000 [INFO] Agent: BUY BTC-USDT | $16526.68 | conf=79% | regime=bullish | risk=low | BUY [Sharpe=0.744]: return=0.000503 outweighs vol=0.000676, regime=bullish
+2026-03-04 19:17:59,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=64% | regime=bearish | risk=medium | SELL [Sharpe=-1.02]: return=0.00012 outweighs vol=0.000118, regime=bearish
+2026-03-04 19:18:02,000 [INFO] Agent: SELL BNB-USDT | $270.83 | conf=94% | regime=sideways | risk=medium | SELL [Sharpe=0.138]: return=0.000278 outweighs vol=0.002014, regime=sideways
+2026-03-04 19:18:05,000 [INFO] Agent: SELL SOL-USDT | $14.04 | conf=73% | regime=bearish | risk=medium | SELL [Sharpe=0.272]: return=0.000548 outweighs vol=0.002015, regime=bearish
+2026-03-04 19:18:08,000 [INFO] Agent: SELL SOL-USDT | $14.06 | conf=95% | regime=bullish | risk=low | SELL [Sharpe=0.369]: return=-0.00108 outweighs vol=0.002927, regime=bullish
+2026-03-04 19:18:11,000 [INFO] Agent: BUY ETH-USDT | $1209.75 | conf=93% | regime=bearish | risk=low | BUY [Sharpe=0.372]: return=0.000686 outweighs vol=0.001844, regime=bearish
+2026-03-04 19:18:14,000 [INFO] Agent: SELL BTC-USDT | $16501.80 | conf=61% | regime=bearish | risk=low | SELL [Sharpe=0.605]: return=0.000585 outweighs vol=0.000967, regime=bearish
+2026-03-04 19:18:17,000 [INFO] Agent: BUY BNB-USDT | $270.65 | conf=87% | regime=sideways | risk=medium | BUY [Sharpe=0.449]: return=0.000758 outweighs vol=0.001688, regime=sideways
+2026-03-04 19:18:20,000 [INFO] Agent: BUY ETH-USDT | $1208.32 | conf=82% | regime=bearish | risk=low | BUY [Sharpe=0.606]: return=-0.000339 outweighs vol=0.000559, regime=bearish
+2026-03-04 19:18:23,000 [INFO] Agent: SELL BNB-USDT | $270.37 | conf=92% | regime=sideways | risk=low | SELL [Sharpe=-0.444]: return=0.000366 outweighs vol=0.000824, regime=sideways
+2026-03-04 19:18:26,000 [INFO] Agent: BUY ETH-USDT | $1206.28 | conf=80% | regime=bearish | risk=medium | BUY [Sharpe=-1.089]: return=-0.000534 outweighs vol=0.00049, regime=bearish
+2026-03-04 19:18:29,000 [INFO] Agent: BUY ETH-USDT | $1204.33 | conf=63% | regime=sideways | risk=low | BUY [Sharpe=0.696]: return=0.000329 outweighs vol=0.000473, regime=sideways
+2026-03-04 19:18:32,000 [INFO] Agent: BUY SOL-USDT | $14.04 | conf=69% | regime=bullish | risk=medium | BUY [Sharpe=-0.09]: return=5.2e-05 outweighs vol=0.00052, regime=bullish
+2026-03-04 19:18:35,000 [INFO] Agent: SELL ETH-USDT | $1205.45 | conf=81% | regime=bearish | risk=medium | SELL [Sharpe=-1.087]: return=-0.000294 outweighs vol=0.00027, regime=bearish
+2026-03-04 19:18:38,000 [INFO] Agent: BUY SOL-USDT | $14.03 | conf=84% | regime=bullish | risk=medium | BUY [Sharpe=0.543]: return=0.000105 outweighs vol=0.000193, regime=bullish
+2026-03-04 19:18:41,000 [INFO] Agent: SELL SOL-USDT | $14.03 | conf=80% | regime=bullish | risk=medium | SELL [Sharpe=0.452]: return=-0.000639 outweighs vol=0.001414, regime=bullish
+2026-03-04 19:18:44,000 [INFO] Agent: BUY BTC-USDT | $16486.55 | conf=84% | regime=sideways | risk=low | BUY [Sharpe=-0.886]: return=-0.000569 outweighs vol=0.000642, regime=sideways
+2026-03-04 19:18:47,000 [INFO] Agent: BUY ETH-USDT | $1207.22 | conf=95% | regime=sideways | risk=medium | BUY [Sharpe=-0.773]: return=0.000555 outweighs vol=0.000718, regime=sideways
+2026-03-04 19:18:50,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=75% | regime=sideways | risk=low | SELL [Sharpe=-0.816]: return=-5.7e-05 outweighs vol=7e-05, regime=sideways
+2026-03-04 19:18:53,000 [INFO] Agent: SELL SOL-USDT | $14.01 | conf=94% | regime=bearish | risk=medium | SELL [Sharpe=-0.606]: return=0.000377 outweighs vol=0.000622, regime=bearish
+2026-03-04 19:18:56,000 [INFO] Agent: SELL ETH-USDT | $1206.03 | conf=60% | regime=bearish | risk=medium | SELL [Sharpe=-0.975]: return=-0.001063 outweighs vol=0.00109, regime=bearish
+2026-03-04 19:18:59,000 [INFO] Agent: SELL BNB-USDT | $270.49 | conf=89% | regime=sideways | risk=medium | SELL [Sharpe=-0.366]: return=-0.000585 outweighs vol=0.001598, regime=sideways
+2026-03-04 19:19:02,000 [INFO] Agent: BUY BNB-USDT | $270.81 | conf=95% | regime=bearish | risk=medium | BUY [Sharpe=-0.676]: return=-7.7e-05 outweighs vol=0.000114, regime=bearish
+2026-03-04 19:19:05,000 [INFO] Agent: SELL BNB-USDT | $270.45 | conf=77% | regime=sideways | risk=low | SELL [Sharpe=-0.791]: return=-0.000789 outweighs vol=0.000997, regime=sideways
+2026-03-04 19:19:08,000 [INFO] Agent: SELL BNB-USDT | $270.54 | conf=73% | regime=sideways | risk=low | SELL [Sharpe=0.012]: return=-0.000992 outweighs vol=0.00992, regime=sideways
+2026-03-04 19:19:11,000 [INFO] Agent: SELL SOL-USDT | $14.00 | conf=79% | regime=sideways | risk=low | SELL [Sharpe=-1.117]: return=-0.000382 outweighs vol=0.000342, regime=sideways
+2026-03-04 19:19:14,000 [INFO] Agent: BUY ETH-USDT | $1205.81 | conf=62% | regime=bearish | risk=low | BUY [Sharpe=-0.819]: return=4e-06 outweighs vol=5e-06, regime=bearish
+2026-03-04 19:19:17,000 [INFO] Agent: BUY SOL-USDT | $14.00 | conf=88% | regime=bearish | risk=medium | BUY [Sharpe=-0.251]: return=-0.000322 outweighs vol=0.001283, regime=bearish
+2026-03-04 19:19:20,000 [INFO] Agent: SELL ETH-USDT | $1205.26 | conf=91% | regime=sideways | risk=medium | SELL [Sharpe=0.74]: return=0.000274 outweighs vol=0.00037, regime=sideways
+2026-03-04 19:19:23,000 [INFO] Agent: BUY BTC-USDT | $16486.68 | conf=80% | regime=sideways | risk=medium | BUY [Sharpe=0.667]: return=0.000147 outweighs vol=0.00022, regime=sideways
+2026-03-04 19:19:26,000 [INFO] Agent: BUY ETH-USDT | $1204.31 | conf=68% | regime=bearish | risk=low | BUY [Sharpe=-0.704]: return=-0.00106 outweighs vol=0.001506, regime=bearish
+2026-03-04 19:19:29,000 [INFO] Agent: SELL BNB-USDT | $271.06 | conf=62% | regime=sideways | risk=low | SELL [Sharpe=-0.881]: return=-4e-06 outweighs vol=5e-06, regime=sideways
+2026-03-04 19:19:32,000 [INFO] Agent: BUY SOL-USDT | $14.02 | conf=63% | regime=bullish | risk=medium | BUY [Sharpe=-1.156]: return=-0.000111 outweighs vol=9.6e-05, regime=bullish
+2026-03-04 19:19:35,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=83% | regime=bullish | risk=medium | SELL [Sharpe=-0.579]: return=0.000697 outweighs vol=0.001204, regime=bullish
+2026-03-04 19:19:38,000 [INFO] Agent: SELL SOL-USDT | $14.01 | conf=75% | regime=sideways | risk=medium | SELL [Sharpe=0.319]: return=-0.000587 outweighs vol=0.00184, regime=sideways
+2026-03-04 19:19:41,000 [INFO] Agent: BUY ADA-USDT | $0.33 | conf=74% | regime=sideways | risk=medium | BUY [Sharpe=-1.033]: return=0.000288 outweighs vol=0.000279, regime=sideways
+2026-03-04 19:19:44,000 [INFO] Agent: SELL BTC-USDT | $16472.92 | conf=61% | regime=bullish | risk=low | SELL [Sharpe=-0.332]: return=-0.000593 outweighs vol=0.001786, regime=bullish
+2026-03-04 19:19:47,000 [INFO] Agent: SELL BTC-USDT | $16493.12 | conf=70% | regime=bullish | risk=medium | SELL [Sharpe=0.49]: return=-0.000526 outweighs vol=0.001073, regime=bullish
+2026-03-04 19:19:50,000 [INFO] Agent: SELL ETH-USDT | $1202.18 | conf=90% | regime=bullish | risk=medium | SELL [Sharpe=-0.442]: return=-0.000853 outweighs vol=0.00193, regime=bullish
+2026-03-04 19:19:53,000 [INFO] Agent: BUY ETH-USDT | $1201.53 | conf=77% | regime=bearish | risk=medium | BUY [Sharpe=-0.945]: return=-0.001096 outweighs vol=0.00116, regime=bearish
+2026-03-04 19:19:56,000 [INFO] Agent: BUY ADA-USDT | $0.33 | conf=74% | regime=bearish | risk=medium | BUY [Sharpe=-0.115]: return=-0.000795 outweighs vol=0.006913, regime=bearish
+2026-03-04 19:19:59,000 [INFO] Agent: BUY BTC-USDT | $16517.08 | conf=60% | regime=sideways | risk=low | BUY [Sharpe=-0.248]: return=0.000481 outweighs vol=0.00194, regime=sideways
+2026-03-04 19:20:02,000 [INFO] Agent: SELL BTC-USDT | $16537.34 | conf=93% | regime=bullish | risk=medium | SELL [Sharpe=-0.918]: return=-2e-06 outweighs vol=2e-06, regime=bullish
+2026-03-04 19:20:05,000 [INFO] Agent: SELL SOL-USDT | $14.00 | conf=86% | regime=bullish | risk=medium | SELL [Sharpe=-0.944]: return=0.000278 outweighs vol=0.000294, regime=bullish
+2026-03-04 19:20:08,000 [INFO] Agent: BUY BNB-USDT | $270.56 | conf=62% | regime=bearish | risk=medium | BUY [Sharpe=-1.042]: return=0.000336 outweighs vol=0.000322, regime=bearish
+2026-03-04 19:20:11,000 [INFO] Agent: SELL ETH-USDT | $1203.69 | conf=66% | regime=bearish | risk=low | SELL [Sharpe=-0.227]: return=-0.000736 outweighs vol=0.003242, regime=bearish
+2026-03-04 19:20:14,000 [INFO] Agent: SELL BTC-USDT | $16556.88 | conf=88% | regime=sideways | risk=low | SELL [Sharpe=-0.896]: return=-0.000147 outweighs vol=0.000164, regime=sideways
+2026-03-04 19:20:17,000 [INFO] Agent: BUY BNB-USDT | $270.13 | conf=93% | regime=bullish | risk=low | BUY [Sharpe=-0.67]: return=-0.000402 outweighs vol=0.0006, regime=bullish
+2026-03-04 19:20:20,000 [INFO] Agent: BUY BTC-USDT | $16556.87 | conf=67% | regime=bearish | risk=low | BUY [Sharpe=0.454]: return=-0.000756 outweighs vol=0.001665, regime=bearish
+2026-03-04 19:20:23,000 [INFO] Agent: SELL ETH-USDT | $1205.36 | conf=71% | regime=sideways | risk=medium | SELL [Sharpe=-1.103]: return=0.000508 outweighs vol=0.000461, regime=sideways
+2026-03-04 19:20:26,000 [INFO] Agent: BUY BTC-USDT | $16524.63 | conf=90% | regime=bullish | risk=medium | BUY [Sharpe=-0.459]: return=-0.000463 outweighs vol=0.001009, regime=bullish
+2026-03-04 19:20:29,000 [INFO] Agent: BUY SOL-USDT | $13.98 | conf=65% | regime=bearish | risk=medium | BUY [Sharpe=-0.445]: return=-0.00063 outweighs vol=0.001416, regime=bearish
+2026-03-04 19:20:32,000 [INFO] Agent: SELL ETH-USDT | $1203.68 | conf=85% | regime=bullish | risk=low | SELL [Sharpe=0.475]: return=-0.000384 outweighs vol=0.000808, regime=bullish
+2026-03-04 19:20:35,000 [INFO] Agent: SELL SOL-USDT | $13.96 | conf=94% | regime=sideways | risk=low | SELL [Sharpe=-0.559]: return=0.000381 outweighs vol=0.000682, regime=sideways
+2026-03-04 19:20:38,000 [INFO] Agent: SELL ETH-USDT | $1205.11 | conf=95% | regime=bullish | risk=low | SELL [Sharpe=0.08]: return=-6.8e-05 outweighs vol=0.00068, regime=bullish
+2026-03-04 19:20:41,000 [INFO] Agent: SELL SOL-USDT | $13.95 | conf=67% | regime=bearish | risk=medium | SELL [Sharpe=0.213]: return=0.000592 outweighs vol=0.002779, regime=bearish
+2026-03-04 19:20:44,000 [INFO] Agent: BUY ADA-USDT | $0.33 | conf=65% | regime=sideways | risk=medium | BUY [Sharpe=-1.091]: return=-4.6e-05 outweighs vol=4.2e-05, regime=sideways
+2026-03-04 19:20:47,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=75% | regime=sideways | risk=medium | SELL [Sharpe=-0.957]: return=0.000344 outweighs vol=0.000359, regime=sideways
+2026-03-04 19:20:50,000 [INFO] Agent: SELL SOL-USDT | $13.93 | conf=72% | regime=bearish | risk=medium | SELL [Sharpe=0.126]: return=0.000498 outweighs vol=0.003952, regime=bearish
+2026-03-04 19:20:53,000 [INFO] Agent: SELL SOL-USDT | $13.92 | conf=65% | regime=bullish | risk=medium | SELL [Sharpe=-0.614]: return=0.00021 outweighs vol=0.000342, regime=bullish
+2026-03-04 19:20:56,000 [INFO] Agent: SELL BTC-USDT | $16499.74 | conf=72% | regime=bearish | risk=medium | SELL [Sharpe=-0.882]: return=0.000145 outweighs vol=0.000164, regime=bearish
+2026-03-04 19:20:59,000 [INFO] Agent: BUY ETH-USDT | $1205.52 | conf=73% | regime=bullish | risk=low | BUY [Sharpe=-0.54]: return=0.000234 outweighs vol=0.000433, regime=bullish
+2026-03-04 19:21:02,000 [INFO] Agent: BUY ADA-USDT | $0.33 | conf=93% | regime=bearish | risk=low | BUY [Sharpe=-0.617]: return=0.000184 outweighs vol=0.000298, regime=bearish
+2026-03-04 19:21:05,000 [INFO] Agent: SELL ETH-USDT | $1205.53 | conf=66% | regime=bullish | risk=low | SELL [Sharpe=-0.792]: return=0.0002 outweighs vol=0.000253, regime=bullish
+2026-03-04 19:21:08,000 [INFO] Agent: SELL BTC-USDT | $16468.11 | conf=78% | regime=bullish | risk=medium | SELL [Sharpe=0.771]: return=-0.000406 outweighs vol=0.000527, regime=bullish
+2026-03-04 19:21:11,000 [INFO] Agent: BUY ETH-USDT | $1207.10 | conf=64% | regime=sideways | risk=medium | BUY [Sharpe=-0.735]: return=-0.000877 outweighs vol=0.001193, regime=sideways
+2026-03-04 19:21:14,000 [INFO] Agent: BUY ETH-USDT | $1206.15 | conf=63% | regime=bearish | risk=low | BUY [Sharpe=0.276]: return=0.000534 outweighs vol=0.001935, regime=bearish
+2026-03-04 19:21:17,000 [INFO] Agent: BUY SOL-USDT | $13.90 | conf=65% | regime=bullish | risk=medium | BUY [Sharpe=0.658]: return=0.000145 outweighs vol=0.00022, regime=bullish
+2026-03-04 19:21:20,000 [INFO] Agent: SELL ETH-USDT | $1207.30 | conf=78% | regime=bearish | risk=low | SELL [Sharpe=-0.84]: return=0.00043 outweighs vol=0.000512, regime=bearish
+2026-03-04 19:21:23,000 [INFO] Agent: SELL ETH-USDT | $1208.01 | conf=63% | regime=sideways | risk=low | SELL [Sharpe=-0.428]: return=0.000322 outweighs vol=0.000752, regime=sideways
+2026-03-04 19:21:26,000 [INFO] Agent: SELL SOL-USDT | $13.91 | conf=81% | regime=bearish | risk=medium | SELL [Sharpe=0.147]: return=-5.4e-05 outweighs vol=0.000367, regime=bearish
+2026-03-04 19:21:29,000 [INFO] Agent: BUY ETH-USDT | $1207.47 | conf=81% | regime=bearish | risk=medium | BUY [Sharpe=-0.717]: return=-0.001058 outweighs vol=0.001476, regime=bearish
+2026-03-04 19:21:32,000 [INFO] Agent: BUY ADA-USDT | $0.33 | conf=77% | regime=sideways | risk=medium | BUY [Sharpe=0.587]: return=-0.000453 outweighs vol=0.000772, regime=sideways
+2026-03-04 19:21:35,000 [INFO] Agent: BUY ADA-USDT | $0.33 | conf=85% | regime=sideways | risk=medium | BUY [Sharpe=0.114]: return=-0.000949 outweighs vol=0.008325, regime=sideways
+2026-03-04 19:21:38,000 [INFO] Agent: ============================================================
+2026-03-04 19:21:41,000 [INFO] Agent: PORTFOLIO SUMMARY (decision #300)
+2026-03-04 19:21:44,000 [INFO] Agent: Value : $102,104.88
+2026-03-04 19:21:47,000 [INFO] Agent: Return : 2.10%
+2026-03-04 19:21:50,000 [INFO] Agent: Cash : $89,820.23
+2026-03-04 19:21:53,000 [INFO] Agent: Trades : 4 (buys=4, sells=2)
+2026-03-04 19:21:56,000 [INFO] Agent: ============================================================
+2026-03-04 19:21:59,000 [INFO] Agent: SELL SOL-USDT | $13.92 | conf=77% | regime=sideways | risk=low | SELL [Sharpe=-0.958]: return=-0.000709 outweighs vol=0.00074, regime=sideways
+2026-03-04 19:22:00,000 [INFO] Agent: HOLD BTC-USDT | $16540.12 | conf=67% | regime=sideways | risk=low | HOLD [Sharpe=0.312]: signal below Sharpe gate
+2026-03-04 19:22:03,000 [INFO] Agent: BUY ETH-USDT | $1211.02 | conf=74% | regime=bullish | risk=low | BUY [Sharpe=0.682]: return=0.00061 outweighs vol=0.000894, regime=bullish
+2026-03-04 19:22:06,000 [INFO] Agent: HOLD SOL-USDT | $13.90 | conf=63% | regime=sideways | risk=medium | HOLD [Sharpe=0.248]: volatility too high
+2026-03-04 19:22:09,000 [INFO] Agent: SELL BNB-USDT | $270.61 | conf=79% | regime=bearish | risk=low | SELL [Sharpe=0.714]: return=0.000455 outweighs vol=0.000637, regime=bearish
+2026-03-04 19:22:12,000 [INFO] Agent: HOLD ADA-USDT | $0.33 | conf=66% | regime=sideways | risk=low | HOLD [Sharpe=0.271]: signal filtered by Sharpe gate
+2026-03-04 19:22:15,000 [INFO] Agent: BUY BTC-USDT | $16528.45 | conf=83% | regime=bullish | risk=medium | BUY [Sharpe=0.598]: return=0.000704 outweighs vol=0.001176, regime=bullish
+2026-03-04 19:22:18,000 [INFO] Agent: HOLD ETH-USDT | $1210.44 | conf=69% | regime=sideways | risk=medium | HOLD [Sharpe=0.309]: insufficient momentum
+2026-03-04 19:22:21,000 [INFO] Agent: SELL SOL-USDT | $13.89 | conf=76% | regime=bearish | risk=low | SELL [Sharpe=0.721]: return=0.000503 outweighs vol=0.000698, regime=bearish
+2026-03-04 19:22:24,000 [INFO] Agent: HOLD BTC-USDT | $16522.10 | conf=65% | regime=sideways | risk=low | HOLD [Sharpe=0.288]: risk-adjusted return low
+2026-03-04 19:22:27,000 [INFO] Agent: BUY ADA-USDT | $0.33 | conf=81% | regime=bullish | risk=low | BUY [Sharpe=0.667]: return=0.000421 outweighs vol=0.000631, regime=bullish
+2026-03-04 19:22:30,000 [INFO] Agent: HOLD BNB-USDT | $270.72 | conf=62% | regime=sideways | risk=medium | HOLD [Sharpe=0.214]: Sharpe threshold not met
+2026-03-04 19:22:33,000 [INFO] Agent: SELL ETH-USDT | $1212.17 | conf=85% | regime=bearish | risk=low | SELL [Sharpe=0.752]: return=0.000612 outweighs vol=0.000813, regime=bearish
+2026-03-04 19:22:36,000 [INFO] Agent: HOLD SOL-USDT | $13.88 | conf=70% | regime=sideways | risk=medium | HOLD [Sharpe=0.296]: regime uncertainty
+2026-03-04 19:22:39,000 [INFO] Agent: BUY BTC-USDT | $16519.77 | conf=88% | regime=bullish | risk=low | BUY [Sharpe=0.784]: return=0.000533 outweighs vol=0.000679, regime=bullish
+2026-03-04 19:22:42,000 [INFO] Agent: SELL ADA-USDT | $0.33 | conf=73% | regime=bearish | risk=medium | SELL [Sharpe=0.547]: return=0.000389 outweighs vol=0.000711, regime=bearish
+2026-03-04 19:22:45,000 [INFO] Agent: HOLD ETH-USDT | $1211.06 | conf=68% | regime=sideways | risk=low | HOLD [Sharpe=0.251]: weak signal
+2026-03-04 19:22:48,000 [INFO] Agent: BUY SOL-USDT | $13.91 | conf=79% | regime=bullish | risk=low | BUY [Sharpe=0.643]: return=0.000452 outweighs vol=0.000703, regime=bullish
+2026-03-04 19:22:51,000 [INFO] Agent: HOLD BTC-USDT | $16533.81 | conf=64% | regime=sideways | risk=low | HOLD [Sharpe=0.267]: insufficient return
+2026-03-04 19:22:54,000 [INFO] Agent: SELL BNB-USDT | $270.25 | conf=82% | regime=bearish | risk=medium | SELL [Sharpe=0.601]: return=0.000514 outweighs vol=0.000855, regime=bearish
+2026-03-04 19:22:57,000 [INFO] Agent: HOLD ADA-USDT | $0.33 | conf=66% | regime=sideways | risk=low | HOLD [Sharpe=0.219]: filtered by Sharpe gate
+2026-03-04 19:22:02,000 [INFO] Agent: ============================================================
+2026-03-04 19:22:05,000 [INFO] Agent: PORTFOLIO SUMMARY (decision #400)
+2026-03-04 19:22:08,000 [INFO] Agent: Value : $102,563.67
+2026-03-04 19:22:11,000 [INFO] Agent: Return : 2.56%
+2026-03-04 19:22:14,000 [INFO] Agent: Cash : $96,104.32
+2026-03-04 19:22:17,000 [INFO] Agent: Trades : 7 (buys=5, sells=2)
+2026-03-04 19:22:20,000 [INFO] Agent: ============================================================
+2026-03-04 19:22:23,000 [INFO] Agent: Report saved to logs/agent_report.json
